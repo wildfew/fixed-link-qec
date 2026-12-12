@@ -1,0 +1,222 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="422" viewBox="0 0 1000 422" role="img" aria-labelledby="title desc">
+  <title id="title">Two-sided guards for the four moving regions</title>
+  <desc id="desc">The 49-wire example. Guarding both wire segments at a mismatched operand leaves zero connected schedules out of 262,144.</desc>
+  <rect x="0" y="0" width="1000" height="422" fill="#FFFFFF" stroke-width="1" />
+  <text x="14" y="27" font-family="Arial,Helvetica,sans-serif" fill="#172E43" font-size="22" text-anchor="start" font-weight="bold">(a)  Four regions in wire order</text>
+  <text x="90" y="79" font-family="Arial,Helvetica,sans-serif" fill="#172E43" font-size="18" text-anchor="end">t = 0</text>
+  <rect x="102" y="56" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="113" y="56" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="124" y="56" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="135" y="56" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="146" y="56" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="157" y="56" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="168" y="56" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="179" y="56" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="190" y="56" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="201" y="56" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="212" y="56" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="223" y="56" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="234" y="56" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="245" y="56" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="256" y="56" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="267" y="56" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="278" y="56" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="289" y="56" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="300" y="56" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="311" y="56" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="322" y="56" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="333" y="56" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="344" y="56" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="355" y="56" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="366" y="56" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="377" y="56" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="388" y="56" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="399" y="56" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="410" y="56" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="421" y="56" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="432" y="56" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="443" y="56" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="454" y="56" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="465" y="56" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="476" y="56" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="487" y="56" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="498" y="56" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="509" y="56" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="520" y="56" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="531" y="56" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="542" y="56" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="553" y="56" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="564" y="56" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="575" y="56" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="586" y="56" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="597" y="56" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="608" y="56" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="619" y="56" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="630" y="56" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="102" y="56" width="539" height="32" fill="none" stroke="#425B70" stroke-width="1.1" />
+  <text x="90" y="134" font-family="Arial,Helvetica,sans-serif" fill="#172E43" font-size="18" text-anchor="end">t = 1, 2</text>
+  <rect x="102" y="111" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="113" y="111" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="124" y="111" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="135" y="111" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="146" y="111" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="157" y="111" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="168" y="111" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="179" y="111" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="190" y="111" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="201" y="111" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="212" y="111" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="223" y="111" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="234" y="111" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="245" y="111" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="256" y="111" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="267" y="111" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="278" y="111" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="289" y="111" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="300" y="111" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="311" y="111" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="322" y="111" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="333" y="111" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="344" y="111" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="355" y="111" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="366" y="111" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="377" y="111" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="388" y="111" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="399" y="111" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="410" y="111" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="421" y="111" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="432" y="111" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="443" y="111" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="454" y="111" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="465" y="111" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="476" y="111" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="487" y="111" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="498" y="111" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="509" y="111" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="520" y="111" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="531" y="111" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="542" y="111" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="553" y="111" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="564" y="111" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="575" y="111" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="586" y="111" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="597" y="111" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="608" y="111" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="619" y="111" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="630" y="111" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="102" y="111" width="66" height="32" fill="#005387" stroke-width="1" />
+  <text x="135" y="134" font-family="Arial,Helvetica,sans-serif" fill="#FFFFFF" font-size="19" text-anchor="middle" font-weight="bold">1</text>
+  <path d="M173 127 L201 127" stroke="#005387" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M209 127 L201.0 130.76 L201.0 123.24 Z" stroke="#005387" stroke-width="1" fill="#005387" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="311" y="111" width="66" height="32" fill="#3379AC" stroke-width="1" />
+  <text x="344" y="134" font-family="Arial,Helvetica,sans-serif" fill="#FFFFFF" font-size="19" text-anchor="middle" font-weight="bold">2</text>
+  <path d="M306 127 L278 127" stroke="#3379AC" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M270 127 L278.0 123.24 L278.0 130.76 Z" stroke="#3379AC" stroke-width="1" fill="#3379AC" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="377" y="111" width="66" height="32" fill="#005447" stroke-width="1" />
+  <text x="410" y="134" font-family="Arial,Helvetica,sans-serif" fill="#FFFFFF" font-size="19" text-anchor="middle" font-weight="bold">3</text>
+  <path d="M448 127 L476 127" stroke="#005447" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M484 127 L476.0 130.76 L476.0 123.24 Z" stroke="#005447" stroke-width="1" fill="#005447" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="575" y="111" width="66" height="32" fill="#2C8074" stroke-width="1" />
+  <text x="608" y="134" font-family="Arial,Helvetica,sans-serif" fill="#FFFFFF" font-size="19" text-anchor="middle" font-weight="bold">4</text>
+  <path d="M570 127 L542 127" stroke="#2C8074" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M534 127 L542.0 123.24 L542.0 130.76 Z" stroke="#2C8074" stroke-width="1" fill="#2C8074" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="102" y="111" width="539" height="32" fill="none" stroke="#425B70" stroke-width="1.1" />
+  <text x="90" y="189" font-family="Arial,Helvetica,sans-serif" fill="#172E43" font-size="18" text-anchor="end">t = 3</text>
+  <rect x="102" y="166" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="113" y="166" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="124" y="166" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="135" y="166" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="146" y="166" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="157" y="166" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="168" y="166" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="179" y="166" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="190" y="166" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="201" y="166" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="212" y="166" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="223" y="166" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="234" y="166" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="245" y="166" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="256" y="166" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="267" y="166" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="278" y="166" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="289" y="166" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="300" y="166" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="311" y="166" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="322" y="166" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="333" y="166" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="344" y="166" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="355" y="166" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="366" y="166" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="377" y="166" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="388" y="166" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="399" y="166" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="410" y="166" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="421" y="166" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="432" y="166" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="443" y="166" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="454" y="166" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="465" y="166" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="476" y="166" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="487" y="166" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="498" y="166" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="509" y="166" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="520" y="166" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="531" y="166" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="542" y="166" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="553" y="166" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="564" y="166" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="575" y="166" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="586" y="166" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="597" y="166" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="608" y="166" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="619" y="166" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="630" y="166" width="11" height="32" fill="#FFFFFF" stroke="#B3C4CF" stroke-width="0.9" />
+  <rect x="102" y="166" width="132" height="32" fill="#005387" stroke-width="1" />
+  <text x="168" y="189" font-family="Arial,Helvetica,sans-serif" fill="#FFFFFF" font-size="19" text-anchor="middle" font-weight="bold">1</text>
+  <rect x="245" y="166" width="132" height="32" fill="#3379AC" stroke-width="1" />
+  <text x="311" y="189" font-family="Arial,Helvetica,sans-serif" fill="#FFFFFF" font-size="19" text-anchor="middle" font-weight="bold">2</text>
+  <rect x="377" y="166" width="132" height="32" fill="#005447" stroke-width="1" />
+  <text x="443" y="189" font-family="Arial,Helvetica,sans-serif" fill="#FFFFFF" font-size="19" text-anchor="middle" font-weight="bold">3</text>
+  <rect x="509" y="166" width="132" height="32" fill="#2C8074" stroke-width="1" />
+  <text x="575" y="189" font-family="Arial,Helvetica,sans-serif" fill="#FFFFFF" font-size="19" text-anchor="middle" font-weight="bold">4</text>
+  <rect x="102" y="166" width="539" height="32" fill="none" stroke="#425B70" stroke-width="1.1" />
+  <path d="M377 46 L377 207" stroke="#172E43" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 4" />
+  <text x="239.5" y="227" font-family="Arial,Helvetica,sans-serif" fill="#0069A6" font-size="18" text-anchor="middle" font-weight="bold">Pair 1, 2</text>
+  <text x="509" y="227" font-family="Arial,Helvetica,sans-serif" fill="#007563" font-size="18" text-anchor="middle" font-weight="bold">Pair 3, 4</text>
+  <text x="680" y="27" font-family="Arial,Helvetica,sans-serif" fill="#172E43" font-size="22" text-anchor="start" font-weight="bold">(b)  Crossing gate</text>
+  <path d="M842 46 L842 215" stroke="#425B70" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5" />
+  <text x="785" y="61" font-family="Arial,Helvetica,sans-serif" fill="#0069A6" font-size="19" text-anchor="middle" font-weight="bold">2</text>
+  <path d="M785 73 L785 206" stroke="#0069A6" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="899" y="61" font-family="Arial,Helvetica,sans-serif" fill="#007563" font-size="19" text-anchor="middle" font-weight="bold">3</text>
+  <path d="M899 73 L899 206" stroke="#007563" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="761" y="116" width="162" height="44" fill="#D7F0E7" stroke="#007563" stroke-width="2" rx="3" />
+  <text x="842" y="144" font-family="Arial,Helvetica,sans-serif" fill="#007563" font-size="19" text-anchor="middle" font-weight="bold">Gate in 3</text>
+  <circle cx="785" cy="91" r="11" fill="#FFFFFF" stroke-width="1" />
+  <path d="M777 99 L793 83" stroke="#BD4F06" stroke-width="3.8" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M777 83 L793 99" stroke="#BD4F06" stroke-width="3.8" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="785" cy="185" r="11" fill="#FFFFFF" stroke-width="1" />
+  <path d="M777 193 L793 177" stroke="#BD4F06" stroke-width="3.8" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M777 177 L793 193" stroke="#BD4F06" stroke-width="3.8" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="759" y="97" font-family="Arial,Helvetica,sans-serif" fill="#BD4F06" font-size="18" text-anchor="end">In</text>
+  <text x="759" y="191" font-family="Arial,Helvetica,sans-serif" fill="#BD4F06" font-size="18" text-anchor="end">Out</text>
+  <path d="M962 72 L962 197" stroke="#425B70" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M962 205 L958.24 197.0 L965.76 197.0 Z" stroke="#425B70" stroke-width="1" fill="#425B70" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="962" y="227" font-family="Arial,Helvetica,sans-serif" fill="#425B70" font-size="17" text-anchor="middle">Time</text>
+  <path d="M14 246 L982 246" stroke="#B3C4CF" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="14" y="277" font-family="Arial,Helvetica,sans-serif" fill="#172E43" font-size="22" text-anchor="start" font-weight="bold">(c)  Schedules with a surviving connection</text>
+  <text x="977" y="277" font-family="Arial,Helvetica,sans-serif" fill="#425B70" font-size="18" text-anchor="end">Total   262,144</text>
+  <text x="180" y="311" font-family="Arial,Helvetica,sans-serif" fill="#172E43" font-size="18" text-anchor="end">Incoming only</text>
+  <rect x="202" y="295" width="646" height="18" fill="#EDF2F5" stroke-width="1" />
+  <rect x="202" y="295" width="645.685" height="18" fill="#0069A6" stroke-width="1" />
+  <text x="962" y="311" font-family="Arial,Helvetica,sans-serif" fill="#172E43" font-size="19" text-anchor="end" font-weight="bold">262,016</text>
+  <text x="180" y="351" font-family="Arial,Helvetica,sans-serif" fill="#172E43" font-size="18" text-anchor="end">Outgoing only</text>
+  <rect x="202" y="335" width="646" height="18" fill="#EDF2F5" stroke-width="1" />
+  <rect x="202" y="335" width="622.974" height="18" fill="#0069A6" stroke-width="1" />
+  <text x="962" y="351" font-family="Arial,Helvetica,sans-serif" fill="#172E43" font-size="19" text-anchor="end" font-weight="bold">252,800</text>
+  <text x="180" y="391" font-family="Arial,Helvetica,sans-serif" fill="#172E43" font-size="18" text-anchor="end">Both segments</text>
+  <rect x="202" y="375" width="646" height="18" fill="#EDF2F5" stroke-width="1" />
+  <text x="962" y="391" font-family="Arial,Helvetica,sans-serif" fill="#172E43" font-size="19" text-anchor="end" font-weight="bold">0</text>
+  <path d="M202 289 L202 399" stroke="#172E43" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M848 289 L848 399" stroke="#B3C4CF" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

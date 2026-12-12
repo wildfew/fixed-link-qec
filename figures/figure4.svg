@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="398" viewBox="0 0 1000 398" role="img" aria-labelledby="title desc">
+  <title id="title">A pending Pauli during delayed global processing</title>
+  <desc id="desc">A single report initiates the classical computation. Local reports drive three correction periods. The controller responds during the third period. The final write follows that period, before the local bits are released.</desc>
+  <rect x="0" y="0" width="1000" height="398" fill="#FFFFFF" stroke-width="1" />
+  <text x="14" y="31" font-family="Arial,Helvetica,sans-serif" fill="#172E43" font-size="19" text-anchor="start" font-weight="bold">Time</text>
+  <path d="M78 24 L963 24" stroke="#425B70" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M971 24 L963.0 27.759999999999998 L963.0 20.240000000000002 Z" stroke="#425B70" stroke-width="1" fill="#425B70" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="15" y="96" font-family="Arial,Helvetica,sans-serif" fill="#172E43" font-size="19" text-anchor="start" font-weight="bold">Controller</text>
+  <text x="15" y="167" font-family="Arial,Helvetica,sans-serif" fill="#172E43" font-size="19" text-anchor="start" font-weight="bold">Local bits</text>
+  <text x="15" y="238" font-family="Arial,Helvetica,sans-serif" fill="#172E43" font-size="19" text-anchor="start" font-weight="bold">Quantum</text>
+  <path d="M288 49 L288 254" stroke="#B3C4CF" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4" />
+  <path d="M819 110 L819 254" stroke="#B3C4CF" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4" />
+  <rect x="288" y="67" width="456" height="43" fill="#DCECFA" stroke="#0069A6" stroke-width="1.6" rx="3" />
+  <text x="516" y="95" font-family="Arial,Helvetica,sans-serif" fill="#172E43" font-size="19" text-anchor="middle">Compute F from the first report</text>
+  <text x="757" y="95" font-family="Arial,Helvetica,sans-serif" fill="#0069A6" font-size="18" text-anchor="start">Response ready</text>
+  <circle cx="744" cy="89" r="5.5" fill="#0069A6" stroke-width="1" />
+  <path d="M744 110 L744 208" stroke="#0069A6" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5" />
+  <path d="M744 119 L812 119" stroke="#0069A6" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M819 119 L812.0 122.29 L812.0 115.71 Z" stroke="#0069A6" stroke-width="1" fill="#0069A6" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="831" y="125" font-family="Arial,Helvetica,sans-serif" fill="#425B70" font-size="17" text-anchor="start">Finish period</text>
+  <path d="M269 209 L269 89" stroke="#0069A6" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M269 89 L278 89" stroke="#0069A6" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M286 89 L278.0 92.76 L278.0 85.24 Z" stroke="#0069A6" stroke-width="1" fill="#0069A6" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="258" y="134" font-family="Arial,Helvetica,sans-serif" fill="#0069A6" font-size="17" text-anchor="end">Report</text>
+  <rect x="288" y="141" width="670" height="39" fill="#FBE7CF" stroke="#BD4F06" stroke-width="1.5" rx="3" />
+  <text x="561" y="167" font-family="Arial,Helvetica,sans-serif" fill="#172E43" font-size="18" text-anchor="middle">Keep the same reference bits</text>
+  <text x="684" y="167" font-family="Arial,Helvetica,sans-serif" fill="#BD4F06" font-size="19" text-anchor="start" font-style="italic">y</text>
+  <text x="694" y="173" font-family="Arial,Helvetica,sans-serif" fill="#BD4F06" font-size="14" text-anchor="start">0</text>
+  <path d="M958 180 L958 207" stroke="#BD4F06" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 4" />
+  <text x="948" y="201" font-family="Arial,Helvetica,sans-serif" fill="#BD4F06" font-size="17" text-anchor="end">Release</text>
+  <circle cx="958" cy="180" r="4.4" fill="#BD4F06" stroke-width="1" />
+  <rect x="141" y="210" width="147" height="43" fill="#DCECFA" stroke="#0069A6" stroke-width="1.7" rx="3" />
+  <text x="214.5" y="238" font-family="Arial,Helvetica,sans-serif" fill="#172E43" font-size="19" text-anchor="middle">Acquire</text>
+  <path d="M376.5 181 L376.5 201" stroke="#BD4F06" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M376.5 208 L373.21 201.0 L379.79 201.0 Z" stroke="#BD4F06" stroke-width="1" fill="#BD4F06" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="288" y="210" width="177" height="43" fill="#D7F0E7" stroke="#007563" stroke-width="1.7" rx="2" />
+  <text x="376.5" y="238" font-family="Arial,Helvetica,sans-serif" fill="#007563" font-size="19" text-anchor="middle" font-weight="bold">Period 1</text>
+  <path d="M553.5 181 L553.5 201" stroke="#BD4F06" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M553.5 208 L550.21 201.0 L556.79 201.0 Z" stroke="#BD4F06" stroke-width="1" fill="#BD4F06" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="465" y="210" width="177" height="43" fill="#D7F0E7" stroke="#007563" stroke-width="1.7" rx="2" />
+  <text x="553.5" y="238" font-family="Arial,Helvetica,sans-serif" fill="#007563" font-size="19" text-anchor="middle" font-weight="bold">Period 2</text>
+  <path d="M730.5 181 L730.5 201" stroke="#BD4F06" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M730.5 208 L727.21 201.0 L733.79 201.0 Z" stroke="#BD4F06" stroke-width="1" fill="#BD4F06" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="642" y="210" width="177" height="43" fill="#D7F0E7" stroke="#007563" stroke-width="1.7" rx="2" />
+  <text x="730.5" y="238" font-family="Arial,Helvetica,sans-serif" fill="#007563" font-size="19" text-anchor="middle" font-weight="bold">Period 3</text>
+  <rect x="819" y="210" width="139" height="43" fill="#DCECFA" stroke="#0069A6" stroke-width="1.7" rx="3" />
+  <text x="888.5" y="238" font-family="Arial,Helvetica,sans-serif" fill="#172E43" font-size="19" text-anchor="middle">Write F†</text>
+  <path d="M465 257 L24 305" stroke="#B3C4CF" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M642 257 L972 305" stroke="#B3C4CF" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="500" y="300" font-family="Arial,Helvetica,sans-serif" fill="#007563" font-size="19" text-anchor="middle" font-weight="bold">One correction period</text>
+  <rect x="22" y="321" width="185" height="46" fill="#D7F0E7" stroke="#007563" stroke-width="1.5" rx="3" />
+  <text x="114.5" y="350" font-family="Arial,Helvetica,sans-serif" fill="#172E43" font-size="18" text-anchor="middle">Reset scratch</text>
+  <rect x="216" y="321" width="170" height="46" fill="#D7F0E7" stroke="#007563" stroke-width="1.5" rx="3" />
+  <text x="301" y="350" font-family="Arial,Helvetica,sans-serif" fill="#172E43" font-size="18" text-anchor="middle">Extract</text>
+  <rect x="395" y="321" width="169" height="46" fill="#FBE7CF" stroke="#BD4F06" stroke-width="1.5" rx="3" />
+  <text x="465.5" y="350" font-family="Arial,Helvetica,sans-serif" fill="#172E43" font-size="18" text-anchor="middle">XOR with</text>
+  <text x="509.5" y="350" font-family="Arial,Helvetica,sans-serif" fill="#BD4F06" font-size="19" text-anchor="start" font-style="italic">y</text>
+  <text x="519.5" y="356" font-family="Arial,Helvetica,sans-serif" fill="#BD4F06" font-size="14" text-anchor="start">0</text>
+  <rect x="573" y="321" width="212" height="46" fill="#D7F0E7" stroke="#007563" stroke-width="1.5" rx="3" />
+  <text x="679" y="350" font-family="Arial,Helvetica,sans-serif" fill="#172E43" font-size="18" text-anchor="middle">Decode reversibly</text>
+  <rect x="794" y="321" width="184" height="46" fill="#D7F0E7" stroke="#007563" stroke-width="1.5" rx="3" />
+  <text x="886" y="350" font-family="Arial,Helvetica,sans-serif" fill="#172E43" font-size="18" text-anchor="middle">Correct data</text>
+</svg>
