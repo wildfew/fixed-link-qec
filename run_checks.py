@@ -25,6 +25,7 @@ CHECKS = (
 def verify_integrity():
     expected = {
         "Manuscript.md",
+        "Manuscript.pdf",
         "README.md",
         "check_manuscript.py",
         "plot_figures.py",

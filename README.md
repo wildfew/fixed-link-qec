@@ -1,6 +1,6 @@
 # Optimal adversarial fault tolerance on a square grid with fixed links
 
-[Manuscript](Manuscript.md) · [Figures](figures/) · [Verification code](verification/)
+[Read the PDF](Manuscript.pdf) · [Markdown](Manuscript.md) · [Figures](figures/) · [Verification code](verification/)
 
 For quantum error correction on a square grid of $N$ qubits with at most $s$ fixed long-range links, the optimal sustainable budget for exact storage is $\Theta(\sqrt{N}+s)$ adversarial faults per gate layer. A single fixed matching achieves this scaling for positive-rate storage and supports universal fault-tolerant computation on encoded inputs.
 
